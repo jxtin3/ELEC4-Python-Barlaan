@@ -2,4 +2,4 @@
 002, Shea Santos, IV-BSIT-C, 99.0
 003, Justine Barlaan, IV-BSIT-B, 80.5
 004, Mikha Lim, IV-BSIT-A, 88.0
-005, Primo Doe, IV-BSIT-D, 95.0
+005, Primo Doe, IV-BSIT-B, 96.0

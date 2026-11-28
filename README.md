@@ -32,28 +32,78 @@
 Run these commands from the root of the repository:
 
 ```bash
+# P1 – Student Grade Calculator
 python set1/p1/p1_grade_calculator.py
+
+# P2 – Custom Module (student_utils)
 python set1/p2/p2_main.py
+
+# P3 – Student Record Manager
 python set1/p3/p3_record_manager.py
+
+# P4 – Safe Menu Program (Exceptions)
 python set1/p4/p4_exceptions.py
+
+# P5 – Student Information File System (Set 2)
 python set2/p5/p5_file_system.py
+
+# P6 – Recursion Toolkit (Set 2)
 python set2/p6/p6_recursion.py
+
+# P7 – Student Management System with Classes (Set 2)
 python set2/p7/p7_classes.py
+
+# P8 – Inheritance and Polymorphism (Set 2)
 python set2/p8/p8_inheritance.py
 ```
 
 ## Screenshots
 
-<!-- Add at least one screenshot per activity, e.g. ![P1 output](set1/p1/screenshots/p1_run.png) -->
+### P1 – Student Grade Calculator
+| Description | Screenshot |
+|---|---|
+| Invalid menu choices and viewing results with no grades | ![P1 Validation](set1/p1/screenshots/p1_validation.png) |
+| Passing result (average, highest, lowest, pass/fail) | ![P1 Result](set1/p1/screenshots/p1_result.png) |
+| Grade input validation and failing result | ![P1 Fail](set1/p1/screenshots/p1_fail.png) |
 
-### P1
-_To be added_
+### P2 – Custom Module: student_utils
+| Description | Screenshot |
+|---|---|
+| Enter grades, view the report with timestamp, and exit | ![P2 Output](set1/p2/screenshots/p2_output.png) |
 
-### P2
-_To be added_
+### P3 – Student Record Manager
+| Description | Screenshot |
+|---|---|
+| Add students | ![P3 Add](set1/p3/screenshots/output1.png) |
+| Display all, and remove a name that is not found | ![P3 Not Found](set1/p3/screenshots/output2.png) |
+| Remove a student, then display all | ![P3 Remove](set1/p3/screenshots/output3.png) |
+| Search by partial name, then exit | ![P3 Search](set1/p3/screenshots/output4.png) |
+| Duplicate prevention | _To be added_ |
 
-### P3
-_To be added_
+### P4 – Safe Menu Program (Exceptions)
+| Description | Screenshot |
+|---|---|
+| Divide: ValueError (non-numeric input) | ![P4 ValueError](set1/p4/screenshots/invalid.png) |
+| Divide: ZeroDivisionError | ![P4 ZeroDivisionError](<set1/p4/screenshots/division by zero.png>) |
+| Open file: FileNotFoundError | ![P4 FileNotFoundError](<set1/p4/screenshots/missing file.png>) |
+| Invalid menu choice | ![P4 Invalid Choice](<set1/p4/screenshots/invalid menu choices.png>) |
 
-### P4
-_To be added_
+### P5 – Student Information File System (Set 2)
+| Description | Screenshot |
+|---|---|
+| _To be added_ | _To be added_ |
+
+### P6 – Recursion Toolkit (Set 2)
+| Description | Screenshot |
+|---|---|
+| _To be added_ | _To be added_ |
+
+### P7 – Student Management System with Classes (Set 2)
+| Description | Screenshot |
+|---|---|
+| _To be added_ | _To be added_ |
+
+### P8 – Inheritance and Polymorphism (Set 2)
+| Description | Screenshot |
+|---|---|
+| _To be added_ | _To be added_ |

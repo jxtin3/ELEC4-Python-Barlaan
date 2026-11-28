@@ -129,25 +129,10 @@ main()
 
 # List vs Set Explanation
 
-# LIST = ordered collection, allows duplicates
-#   student_names = []  
-
-#       We use LIST to:
-#     - Keep insertion order
-#     - Allow numbering (1., 2., 3.)
-#     - Sort alphabetically for display
-#     - Search with partial match (loop through)
-
-# SET = unordered collection, NO duplicates allowed
-#   student_set = set()  
-   
-#        We use SET to:
-#     - Check if name exists FAST (O(1) lookup)
-#     - Prevent duplicates case-insensitively
-#     - "Juan Cruz" and "juan cruz" both become "juan cruz" in set
-
-# IN THIS PROGRAM:
-# - student_names (LIST): stores original names for display/sort/search
-# - student_set (SET): stores lowercase names for fast duplicate check
-# - Both updated together: add to both, remove from both
-# - This gives us: fast duplicate check + ordered display + partial search
+# A LIST is an ordered collection that allows duplicates, while a
+# SET is an unordered collection that does NOT allow duplicates.
+# I used the LIST student_names to keep the original names, so I can
+# display them sorted and numbered, and search them by part of a name.
+# I used the SET student_set to keep the lowercase names, so checking for a
+# duplicate or a missing student is fast, even if the capital letters are different.
+# Both are updated together when a student is added or removed.

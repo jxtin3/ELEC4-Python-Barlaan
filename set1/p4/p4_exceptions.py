@@ -40,6 +40,15 @@ def open_file():
         file.close()
     except FileNotFoundError:
         print("Error: File not found.")
+    except PermissionError:
+        # On Windows this also happens when the name is a folder
+        print("Error: Cannot open that. It may be a folder or a locked file.")
+    except UnicodeDecodeError:
+        # The file is not a text file, for example a picture
+        print("Error: This is not a text file.")
+    except OSError:
+        # Any other file problem, for example a name with < or >
+        print("Error: Invalid file name.")
     else:
         print("=== File contents ===")
         print(contents)

@@ -17,7 +17,8 @@ def get_valid_grade(validgrade):
         grade = input(validgrade)
         try:
             grade = float(grade)
-            if grade < 0 or grade > 100:
+            # "not between 0 and 100" also rejects the input "nan"
+            if not (0 <= grade <= 100):
                 print("Error: Grade must be between 0 and 100.")
             else:
                 return grade

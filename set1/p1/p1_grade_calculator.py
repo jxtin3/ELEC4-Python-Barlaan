@@ -6,12 +6,13 @@
 
 # Function 1 to get one valid grade (0-100)
 def get_valid_grade(validgrade):
-    # while true=it repeat forever until someone stop it
+    
     while True:
         grade = input(validgrade)
         try:
             grade = float(grade)
-            if grade < 0 or grade > 100:
+            # "not between 0 and 100" also rejects the input "nan"
+            if not (0 <= grade <= 100):
                 print("Error: Grade must be between 0 and 100.")
             else:
                 return grade
@@ -137,23 +138,12 @@ while True:
 
 # Local vs Global Variables (Explanation)
 
-# LOCAL VARIABLE = belongs to ONE place only
-# GLOBAL VARIABLE = visible to EVERYWHERE
-
-
-# IN THIS PROGRAM:
-
-# 'grades' in the main loop is LOCAL to main:
-#   grades = []               # Created here
-#   grades = get_grades()     # Replaced here
-#   display_results(grades)   # Passed to function here
-
-# When main calls display_results(grades), the function receive it as a PARAMETER. 
-# This creates a NEW local variable 'grades'inside display_results(). The same happens in
-# compute_average(grades), get_highest(grades), etc.
-#
-# Each function has its OWN 'grades' variable. They don't share
-# one variable - they each get a COPY of the reference.
+# A LOCAL variable is created inside a function and can only be used there,
+# while a GLOBAL variable is created outside all functions and can be seen everywhere.
+# In my program, 'grades' in the main program (grades = []) is GLOBAL.
+# The 'grades' inside get_grades() is LOCAL, so it is returned and saved into the global 'grades'.
+# In display_results(grades), 'grades' is a PARAMETER, which is a local name that
+# receives the same list and only exists while the function runs.
 
 
 

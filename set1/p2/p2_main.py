@@ -92,3 +92,78 @@ while True:
 # Report timestamp (uses built-in datetime module)
 now = datetime.now()
 print("\nReport generated on: " + str(now))
+
+
+# FUNCTION 1 FLOW: get_valid_grade ===========
+# get_valid_grade("Enter grade 1: ") called
+#   │
+#   ▼
+# while True:  (repeats until the grade is correct)
+#   │
+#   ▼
+# user types "abc" → float("abc") fails
+#   │
+#   ▼
+# except: print "Please enter a number" → back to the top
+#   │
+#   ▼
+# user types "150" → float("150") = 150.0
+#   │
+#   ▼
+# if not (0 <= 150 <= 100)?  YES, it is out of range
+#   │
+#   ▼
+# print "Grade must be between 0 and 100" → back to the top
+#   │
+#   ▼
+# user types "85" → float("85") = 85.0
+#   │
+#   ▼
+# if not (0 <= 85 <= 100)?  NO, it is in range
+#   │
+#   ▼
+# else: return 85.0
+
+
+# FUNCTION 2 FLOW: get_grades ================
+# get_grades() called
+#   │
+#   ▼
+# user types "abc" → int("abc") fails → print "Enter a valid integer"
+#   │
+#   ▼
+# user types "0" → 0 > 0? NO → print "Enter a positive number"
+#   │
+#   ▼
+# user types "3" → 3 > 0? YES → break
+#   │
+#   ▼
+# grades = []  and  i = 1
+#   │
+#   ▼
+# i = 1: get_valid_grade → 85.0 → grades = [85.0]
+# i = 2: get_valid_grade → 90.0 → grades = [85.0, 90.0]
+# i = 3: get_valid_grade → 75.0 → grades = [85.0, 90.0, 75.0]
+#   │
+#   ▼
+# i = 4: 4 <= 3? NO → exit the loop
+#   │
+#   ▼
+# return grades
+
+
+# FUNCTION 3 FLOW: display_results ===========
+# display_results([85.0, 90.0, 75.0]) called
+#   │
+#   ▼
+# if len(grades) == 0?  NO
+#   (if YES: print "No grades yet." and return)
+#   │
+#   ▼
+# avg    = student_utils.compute_average(grades) → 83.33...
+# high   = student_utils.get_highest(grades)     → 90.0
+# low    = student_utils.get_lowest(grades)      → 75.0
+# status = student_utils.get_pass_fail(grades)   → "PASS"
+#   │
+#   ▼
+# print the grade report (average rounded to 83.33)

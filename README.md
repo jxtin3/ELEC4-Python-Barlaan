@@ -45,7 +45,10 @@ python set1/p3/p3_record_manager.py
 python set1/p4/p4_exceptions.py
 
 # P5 – Student Information File System (Set 2)
-python set2/p5/p5_file_system.py
+# run it inside its own folder so it can find students.txt
+cd set2/p5
+python p5_file_system.py
+cd ../..
 
 # P6 – Recursion Toolkit (Set 2)
 python set2/p6/p6_recursion.py
@@ -78,7 +81,6 @@ python set2/p8/p8_inheritance.py
 | Display all, and remove a name that is not found | ![P3 Not Found](set1/p3/screenshots/output2.png) |
 | Remove a student, then display all | ![P3 Remove](set1/p3/screenshots/output3.png) |
 | Search by partial name, then exit | ![P3 Search](set1/p3/screenshots/output4.png) |
-| Duplicate prevention | _To be added_ |
 
 ### P4 – Safe Menu Program (Exceptions)
 | Description | Screenshot |
@@ -91,19 +93,23 @@ python set2/p8/p8_inheritance.py
 ### P5 – Student Information File System (Set 2)
 | Description | Screenshot |
 |---|---|
-| _To be added_ | _To be added_ |
+| Display all records and search by ID | ![P5 Display and Search](<set2/p5/screenshots/p5.1_ records saved and search.png>) |
+| Update a record | ![P5 Update](set2/p5/screenshots/p5.2_update.png) |
+| Exit, reopen, and the records are still there | ![P5 Reopened](<set2/p5/screenshots/p5.3_closed and reopened.png>) |
+| Display all after reopening, then exit | ![P5 After Reopening](<set2/p5/screenshots/p5.4_closed and reopened.png>) |
 
 ### P6 – Recursion Toolkit (Set 2)
 | Description | Screenshot |
 |---|---|
-| _To be added_ | _To be added_ |
+| Factorial and Fibonacci | ![P6 Factorial and Fibonacci](<set2/p6/screenshots/p6_factorial and fibonacci.png>) |
+| Sum of numbers and recursive search | ![P6 Sum and Search](<set2/p6/screenshots/p6_sum and recursive.png>) |
 
 ### P7 – Student Management System with Classes (Set 2)
 | Description | Screenshot |
 |---|---|
-| _To be added_ | _To be added_ |
+| Subjects and students, updating a student, and rejecting invalid grades | ![P7 Output](set2/p7/screenshots/p7_output.png) |
 
 ### P8 – Inheritance and Polymorphism (Set 2)
 | Description | Screenshot |
 |---|---|
-| _To be added_ | _To be added_ |
+| The same `introduce()` call gives a different message for each class | ![P8 Output](set2/p8/screenshots/p8_output.png) |
